@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tobat Demo Shop — Sign in</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html">Tobat Demo Shop</a>
+    </header>
+    <main>
+      <form class="login-card" id="login-form" novalidate>
+        <h1>Sign in</h1>
+        <p class="hint">Sign in to browse the catalog.</p>
+        <p class="error" id="login-error" role="alert" hidden></p>
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" />
+        </div>
+        <button type="submit" data-testid="login-button">Sign in</button>
+        <div class="demo-accounts">
+          Demo accounts: <code>qa_user</code>, <code>locked_user</code> — password <code>Demo123!</code>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="/src/login.js"></script>
+  </body>
+</html>

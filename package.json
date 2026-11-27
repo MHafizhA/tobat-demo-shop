@@ -1,0 +1,15 @@
+{
+  "name": "tobat-demo-shop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sample web shop used to exercise Tobat (test plans, automation, CI/CD).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  }
+}
